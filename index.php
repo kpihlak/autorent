@@ -48,8 +48,12 @@
   </div>
 </nav>
     <!-- /menüü -->
-    <!-- sisu -->
+
+        <!-- sisu -->
     <div class="container mt-4">
+    <?php
+        $paring = "SELECT * FROM cars LIMIT 8"; 
+        $valjund = mysqli_query($yhendus, $paring); 
         <div class="row row-cols-1 row-cols-md-4 g-4">
 
   <div class="col">
